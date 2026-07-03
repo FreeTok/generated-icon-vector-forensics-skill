@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generated Icon Vector Forensics"
+  short_description: "Preview, select, and clean generated SVG icons"
+  default_prompt: "Use $generated-icon-vector-forensics to generate several icon-pack previews, wait for my selection, then vectorize and repair the chosen pack."

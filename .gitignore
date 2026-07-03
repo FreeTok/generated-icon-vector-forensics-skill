@@ -1,0 +1,24 @@
+.DS_Store
+Thumbs.db
+
+# Local run artifacts
+.workflow/
+tmp/
+temp/
+output/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
